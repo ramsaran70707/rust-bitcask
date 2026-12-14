@@ -1,0 +1,20 @@
+[package]
+name = "emberkv"
+version = "0.1.0"
+edition = "2021"
+description = "A Bitcask-style log-structured key-value store with crash recovery and compaction"
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "emberkv"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ekv"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+lto = true
